@@ -54,7 +54,7 @@ export default function Home() {
           </div>
         </section>
         <section className="shell section" id="acceso">
-          <div className="service"><div className="eyebrow">Acceso a la plataforma</div><h2>Clientes, conductores y administración.</h2><p className="section-copy">Estamos preparando los accesos separados y los controles de aprobación para conductores. El inicio de sesión todavía no está habilitado en esta vista previa.</p><div className="hero-buttons"><a className="btn primary" href="/registro">Crear cuenta de cliente →</a><a className="btn" href="/ingresar">Iniciar sesión</a><a className="btn" href="/ingresar">Acceso de conductores</a></div></div>
+          <div className="service"><div className="eyebrow">Acceso a la plataforma</div><h2>Clientes, conductores y administración.</h2><p className="section-copy">El acceso con cuenta ya está disponible en esta vista previa. La solicitud de viajes y encomiendas y los paneles operativos se habilitarán en etapas posteriores. Las solicitudes para trabajar como conductor requieren aprobación de Carmen.</p><div className="hero-buttons"><a className="btn primary" href="/registro">Crear cuenta de cliente →</a><a className="btn" href="/ingresar">Iniciar sesión</a><a className="btn" href="/ingresar">Acceso de conductores</a></div></div>
         </section>
       </main>
       <footer><div className="shell footer-inner"><span>© {new Date().getFullYear()} Carmen Transporte</span><span>Movilidad y entregas, con claridad en cada paso.</span></div></footer>
