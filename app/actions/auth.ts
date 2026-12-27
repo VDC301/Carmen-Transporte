@@ -8,12 +8,16 @@ function field(formData: FormData, name: string) {
   return String(formData.get(name) ?? "").trim();
 }
 
-async function callbackUrl() {
+async function siteOrigin() {
   const h = await headers();
   const host = h.get("x-forwarded-host") ?? h.get("host");
   const protocol = h.get("x-forwarded-proto") ?? "https";
-  if (!host) throw new Error("No fue posible identificar el dominio para confirmar el correo.");
-  return `${protocol}://${host}/auth/callback`;
+  if (!host) throw new Error("No fue posible identificar el dominio.");
+  return `${protocol}://${host}`;
+}
+
+async function callbackUrl() {
+  return `${await siteOrigin()}/auth/callback`;
 }
 
 export async function signUpCustomer(formData: FormData) {
@@ -64,6 +68,37 @@ export async function signIn(formData: FormData) {
   }
 
   redirect("/cuenta");
+}
+
+export async function requestPasswordReset(formData: FormData) {
+  const email = field(formData, "email").toLowerCase();
+  if (!email.includes("@")) redirect("/recuperar-contrasena?error=correo");
+
+  const supabase = await createClient();
+  const { error } = await supabase.auth.resetPasswordForEmail(email, {
+    redirectTo: `${await siteOrigin()}/auth/callback?next=/restablecer-contrasena`,
+  });
+
+  if (error) redirect("/recuperar-contrasena?error=envio");
+  // Mensaje deliberadamente genérico para no revelar si el correo está registrado.
+  redirect("/recuperar-contrasena?mensaje=enviado");
+}
+
+export async function updatePassword(formData: FormData) {
+  const password = field(formData, "password");
+  const confirmation = field(formData, "password_confirmation");
+  if (password.length < 8) redirect("/restablecer-contrasena?error=corta");
+  if (password !== confirmation) redirect("/restablecer-contrasena?error=no_coincide");
+
+  const supabase = await createClient();
+  const { data: { user } } = await supabase.auth.getUser();
+  if (!user) redirect("/ingresar?error=recuperacion");
+
+  const { error } = await supabase.auth.updateUser({ password });
+  if (error) redirect("/restablecer-contrasena?error=actualizar");
+
+  await supabase.auth.signOut();
+  redirect("/ingresar?mensaje=actualizada");
 }
 
 export async function signOut() {
