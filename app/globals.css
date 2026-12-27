@@ -84,3 +84,15 @@ footer{border-top:1px solid #ffffff18;padding:28px 0;color:#858c96;font-size:12p
 .auth-form input[type=checkbox]{accent-color:#d6dbe1;width:16px;height:16px}
 .form-divider{border-top:1px solid var(--line);padding-top:18px;color:#aeb5bf;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
 @media(max-width:760px){.auth-shell{min-height:calc(100vh - 68px);padding:24px 14px}.auth-card{border-radius:18px}}
+
+/* Portada: ilustración clara de carretera y automóvil */
+.hero-card{background:linear-gradient(145deg,#1c2026,#101215 70%)}
+.route-art{background:linear-gradient(160deg,#20262d,#101418);isolation:isolate}
+.route-art:before,.route-art:after{content:none}
+.road-band{position:absolute;left:-12%;top:78px;width:124%;height:76px;border:2px solid #69717b;border-left:0;border-right:0;background:linear-gradient(180deg,#343b44,#242a31);transform:rotate(-13deg);box-shadow:0 12px 25px #0007;z-index:0}
+.road-center{position:absolute;left:0;right:0;top:50%;border-top:2px dashed #d8dde355}
+.vehicle{position:absolute;z-index:3;left:47%;top:42%;font-size:38px;filter:drop-shadow(0 5px 5px #0009);transform:rotate(-10deg)}
+.pin{width:14px;height:14px;background:#f1f2f4;border:2px solid #171b20;box-shadow:0 0 0 5px #dfe3e52b;z-index:2}
+.pin.one{left:16%;top:34%}.pin.two{right:16%;bottom:19%}
+.route-label.start{left:7%;top:10%}.route-label.end{right:7%;bottom:8%}
+@media(max-width:760px){.road-band{top:70px}.vehicle{left:45%;top:40%;font-size:34px}}
