@@ -9,9 +9,18 @@ function field(formData: FormData, name: string) {
 }
 
 async function siteOrigin() {
+  // En producción, los correos de autenticación siempre deben volver al dominio oficial,
+  // incluso si la solicitud se inició desde una URL de vista previa de Vercel.
+  const configuredSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
+  if (configuredSiteUrl) return configuredSiteUrl.replace(/\/$/, "");
+
+  if (process.env.NODE_ENV === "production") {
+    return "https://carmen-transporte.vercel.app";
+  }
+
   const h = await headers();
   const host = h.get("x-forwarded-host") ?? h.get("host");
-  const protocol = h.get("x-forwarded-proto") ?? "https";
+  const protocol = h.get("x-forwarded-proto") ?? "http";
   if (!host) throw new Error("No fue posible identificar el dominio.");
   return `${protocol}://${host}`;
 }
