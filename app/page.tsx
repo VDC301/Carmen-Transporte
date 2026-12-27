@@ -29,7 +29,7 @@ export default function Home() {
             <div className="notice">Vista previa inicial. Las solicitudes, cuentas y asignaciones todavía no están conectadas a un sistema operativo real.</div>
           </div>
           <div className="hero-card image-hero">
-            <img src="/images/carmen-transporte.webp" alt="Carmen Transporte: conectamos tu destino, pasajeros, encomiendas y logística." />
+            <img src="/images/carmen-transporte.png" alt="Carmen Transporte: conectamos tu destino, pasajeros, encomiendas y logística." />
           </div>
         </section>
         <section className="shell section" id="servicios">
