@@ -28,9 +28,9 @@ export default function Home() {
             <div className="hero-buttons"><a className="btn primary" href="#servicios">Explorar servicios <span aria-hidden="true">→</span></a><a className="btn" href="#zonas">Ver zonas de servicio</a></div>
             <div className="notice">Vista previa inicial. Las solicitudes, cuentas y asignaciones todavía no están conectadas a un sistema operativo real.</div>
           </div>
-          <div className="hero-card" aria-label="Ilustración conceptual de una ruta">
+          <div className="hero-card" aria-label="Conectamos tu destino: transporte y entregas">
             <div className="eyebrow">Conectamos tu destino</div>
-            <div className="route-art"><span className="route-label start">Punto de recogida</span><span className="route-label end">Destino</span><i className="pin one"/><i className="pin two"/></div>
+            <div className="route-art" aria-label="Carretera con un automóvil entre el punto de recogida y el destino"><div className="road-band"><span className="road-center"/></div><span className="vehicle" aria-hidden="true">🚗</span><span className="route-label start">Punto de recogida</span><span className="route-label end">Destino</span><i className="pin one"/><i className="pin two"/></div>
             <div className="card-foot"><div><strong>De origen a destino</strong><br/><span>Pasajeros · Encomiendas · Logística</span></div><span>CT / 01</span></div>
           </div>
         </section>
