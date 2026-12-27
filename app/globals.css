@@ -104,3 +104,30 @@ footer{border-top:1px solid #ffffff18;padding:28px 0;color:#858c96;font-size:12p
 .car-wheel{position:absolute;bottom:-5px;width:13px;height:13px;border-radius:50%;background:#11151a;border:2px solid #89929e;z-index:3}
 .car-wheel.front{right:7px}.car-wheel.rear{left:8px}
 @media(max-width:760px){.vehicle{left:45%;top:42%;width:56px;height:25px}}
+
+
+/* Escena de carretera realista construida íntegramente con CSS */
+.hero-card{min-height:470px;padding:24px;background:linear-gradient(180deg,#17202b 0%,#111820 100%);box-shadow:0 28px 70px #0008}
+.real-scene{height:330px;border:1px solid #ffffff20;border-radius:18px;overflow:hidden;position:relative;isolation:isolate;background:#91a8bb}
+.scene-sky{position:absolute;inset:0 0 38% 0;background:linear-gradient(180deg,#8aa8c4 0%,#c4c8c0 56%,#f0bd83 100%);z-index:-5}
+.scene-sun{position:absolute;width:70px;height:70px;border-radius:50%;right:17%;top:17%;background:#ffe1a4;filter:blur(1px);box-shadow:0 0 55px 20px #ffd18a77;z-index:-4}
+.scene-city{position:absolute;left:17%;right:8%;bottom:37%;height:48%;display:flex;align-items:flex-end;gap:5px;z-index:-3}
+.scene-city i{display:block;flex:1;min-width:12px;height:65%;background:linear-gradient(90deg,#354b60,#667b8a 48%,#30465a);border:1px solid #ffffff22;box-shadow:inset 5px 0 9px #ffffff12;position:relative}
+.scene-city i:nth-child(2n){height:84%}.scene-city i:nth-child(3n){height:55%}.scene-city i:nth-child(4n){height:100%}
+.scene-city i:after{content:"";position:absolute;inset:9px 4px;background:repeating-linear-gradient(0deg,transparent 0 9px,#f4d9a455 10px 12px),repeating-linear-gradient(90deg,transparent 0 8px,#f4d9a433 9px 10px)}
+.scene-trees{position:absolute;left:0;right:0;bottom:32%;height:22%;z-index:-2;background:radial-gradient(ellipse at 5% 80%,#1d382d 0 18%,transparent 19%),radial-gradient(ellipse at 16% 85%,#294533 0 22%,transparent 23%),radial-gradient(ellipse at 82% 90%,#1c382c 0 23%,transparent 24%),radial-gradient(ellipse at 96% 80%,#294533 0 20%,transparent 21%),linear-gradient(0deg,#24392d 0 22%,transparent 23%)}
+.scene-road{position:absolute;left:-12%;right:-12%;bottom:-29%;height:76%;z-index:-1;background:linear-gradient(180deg,#555b60,#252a30 70%);clip-path:polygon(37% 0,63% 0,100% 100%,0 100%);border-top:4px solid #d7d2c5}
+.scene-road:before,.scene-road:after{content:"";position:absolute;top:0;bottom:0;width:3px;background:#f4f0dfaa}
+.scene-road:before{left:35%}.scene-road:after{right:35%}
+.lane{position:absolute;top:4%;height:24px;width:5px;background:#f4e8c9;transform-origin:top center;opacity:.9}
+.lane-a{left:47%;transform:rotate(5deg)}.lane-b{left:53%;transform:rotate(-5deg)}.lane-c{left:50%;top:38%;height:31px;width:6px}
+.real-scene .vehicle{left:43%;top:68%;width:88px;height:39px;border-radius:24px 25px 12px 12px;background:linear-gradient(160deg,#f5f6f7 0%,#aeb7c1 45%,#66717e 100%);border:1px solid #f8fafc;transform:perspective(180px) rotateX(8deg) rotate(-5deg);filter:drop-shadow(0 12px 7px #0009)}
+.real-scene .vehicle:before{left:19px;top:-17px;width:50px;height:24px;border-radius:16px 17px 3px 3px;background:linear-gradient(180deg,#dce3e9,#657482);border:1px solid #eef2f5}
+.real-scene .car-window{left:26px;top:-12px;width:36px;height:15px;border-radius:11px 11px 2px 2px;background:linear-gradient(120deg,#172633,#40566a)}
+.real-scene .car-wheel{width:18px;height:18px;bottom:-7px}
+.real-scene .car-wheel.front{right:11px}.real-scene .car-wheel.rear{left:12px}
+.real-scene .pin{width:17px;height:17px;border:3px solid #fff;background:#2678dc;box-shadow:0 0 0 5px #2678dc44}
+.real-scene .pin.two{background:#df3d3d;box-shadow:0 0 0 5px #df3d3d44}
+.real-scene .route-label{font-size:11px;background:#101e35e8;border-color:#ffffff55;box-shadow:0 5px 16px #0004}
+.real-scene .route-label.start{left:7%;top:15%}.real-scene .route-label.end{right:7%;bottom:31%}
+@media(max-width:760px){.hero-card{min-height:390px;padding:17px}.real-scene{height:260px}.scene-city{left:12%;right:4%}.real-scene .vehicle{left:39%;top:68%;transform:scale(.82) rotate(-5deg)}.real-scene .route-label{font-size:9px;padding:6px 8px}}
