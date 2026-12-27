@@ -30,7 +30,7 @@ export default function Home() {
           </div>
           <div className="hero-card" aria-label="Conectamos tu destino: transporte y entregas">
             <div className="eyebrow">Conectamos tu destino</div>
-            <div className="route-art" aria-label="Carretera con un automóvil entre el punto de recogida y el destino"><div className="road-band"><span className="road-center"/></div><span className="vehicle" aria-hidden="true"><i className="car-window"/><i className="car-wheel front"/><i className="car-wheel rear"/></span><span className="route-label start">Punto de recogida</span><span className="route-label end">Destino</span><i className="pin one"/><i className="pin two"/></div>
+            <div className="route-art real-scene" aria-label="Escena de carretera con ciudad, árboles y automóvil"><div className="scene-sky"/><div className="scene-sun"/><div className="scene-city"><i/><i/><i/><i/><i/><i/><i/><i/><i/></div><div className="scene-trees"/><div className="scene-road"><i className="lane lane-a"/><i className="lane lane-b"/><i className="lane lane-c"/></div><span className="vehicle" aria-hidden="true"><i className="car-window"/><i className="car-wheel front"/><i className="car-wheel rear"/></span><span className="route-label start">Punto de recogida</span><span className="route-label end">Destino</span><i className="pin one"/><i className="pin two"/></div>
             <div className="card-foot"><div><strong>De origen a destino</strong><br/><span>Pasajeros · Encomiendas · Logística</span></div><span>CT / 01</span></div>
           </div>
         </section>
