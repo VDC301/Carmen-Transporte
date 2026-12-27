@@ -16,7 +16,7 @@ export default function Home() {
           <nav className="nav-links" aria-label="Navegación principal">
             <a href="#servicios">Servicios</a><a href="#zonas">Zonas</a><a href="#como-funciona">Cómo funciona</a>
           </nav>
-          <div className="nav-actions"><a className="btn" href="#acceso">Iniciar sesión</a><a className="btn primary" href="#acceso">Crear cuenta <span aria-hidden="true">↗</span></a></div>
+          <div className="nav-actions"><a className="btn" href="/ingresar">Iniciar sesión</a><a className="btn primary" href="/registro">Crear cuenta <span aria-hidden="true">↗</span></a></div>
         </div>
       </header>
       <main>
@@ -54,7 +54,7 @@ export default function Home() {
           </div>
         </section>
         <section className="shell section" id="acceso">
-          <div className="service"><div className="eyebrow">Acceso a la plataforma</div><h2>Clientes, conductores y administración.</h2><p className="section-copy">Estamos preparando los accesos separados y los controles de aprobación para conductores. El inicio de sesión todavía no está habilitado en esta vista previa.</p><div className="hero-buttons"><span className="btn">Acceso de clientes · Próximamente</span><span className="btn">Registro de conductores · Próximamente</span><span className="btn">Administración · Próximamente</span></div></div>
+          <div className="service"><div className="eyebrow">Acceso a la plataforma</div><h2>Clientes, conductores y administración.</h2><p className="section-copy">Estamos preparando los accesos separados y los controles de aprobación para conductores. El inicio de sesión todavía no está habilitado en esta vista previa.</p><div className="hero-buttons"><a className="btn primary" href="/registro">Crear cuenta de cliente →</a><a className="btn" href="/ingresar">Iniciar sesión</a><a className="btn" href="/ingresar">Acceso de conductores</a></div></div>
         </section>
       </main>
       <footer><div className="shell footer-inner"><span>© {new Date().getFullYear()} Carmen Transporte</span><span>Movilidad y entregas, con claridad en cada paso.</span></div></footer>
